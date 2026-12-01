@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<AudioPrioritySwitcher xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Priorities>
+    <Device Id="{0.0.0.00000000}.{e8301a72-6ea3-4239-83d1-15724bd04268}" Name="DARKRIM SHADOW · 扬声器" />
+    <Device Id="{0.0.0.00000000}.{3c85b2d0-b6c3-4696-96a3-1b29969da23c}" Name="AMD High Definition Audio Device · AG274US4R6B" />
+  </Priorities>
+  <Enabled>true</Enabled>
+  <StartWithWindows>true</StartWithWindows>
+</AudioPrioritySwitcher>

@@ -1,0 +1,13 @@
+# Build and IDE state
+bin/
+obj/
+.vs/
+
+# Runtime state
+*.log
+*.bak
+AudioPrioritySwitcher.data/darkrim-link-state.txt
+
+# Local scratch files
+*.tmp
+*.user
